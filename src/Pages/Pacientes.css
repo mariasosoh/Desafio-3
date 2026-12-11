@@ -1,0 +1,61 @@
+.pagina-pacientes {
+    padding : 20px;
+}
+
+.cabecalho-pacientes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.cabecalho-pacientes h1 {
+    font-size: 20px;
+    color:rgb(2, 99, 26);
+}
+
+.botao-novo-paciente {
+    background-color:rgb(14, 104, 21);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 2px;
+    font-size: 8px;
+}
+
+.tabela-pacientes {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: aliceblue;
+}
+
+.tabela-pacientes th, .tabela-pacientes td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #67db77;
+}
+
+.tabela-pacientes th {
+    background-color: paleturquoise;
+}
+.botao-editar {
+    background-color:rgb(52, 207, 112);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 2px;
+    font-size: 8px;
+}
+
+.botao-excluir {
+    background-color:rgb(52, 207, 112);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 2px;
+    font-size: 8px;
+}
+

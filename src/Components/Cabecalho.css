@@ -1,0 +1,22 @@
+.cabecalho {
+    background-color:rgb(136, 243, 136);
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.cabecalho h1 {
+    margin: 0;
+    font-size: 22px;
+    color: rgb(0, 0, 0);
+}
+
+.cabecalho h2 {
+    font-size: 18px;
+    color: rgb(0, 0, 0);
+}
+
+.cabecalho p {
+    color: black;
+}
+

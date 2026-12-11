@@ -1,0 +1,50 @@
+.pagina-medicos {
+    padding : 20px;
+}
+
+.cabecalho-medicos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cabecalho-medicos h1 {
+    font-size: 20px;
+    color:rgb(31, 99, 54);
+}
+
+.tabela-medicos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(97, 228, 92);
+}
+
+.tabela-medicos th, .tabela-medicos td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #66e76c;
+}
+
+.tabela-medicos th {
+    background-color: rgb(111, 245, 111);
+}
+
+.botao-editar {
+    background-color:rgb(53, 136, 73);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 2px;
+    font-size: 8px;
+}
+
+.botao-excluir {
+    background-color:rgb(53, 136, 73);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 2px;
+    font-size: 8px;
+}
